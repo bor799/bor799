@@ -33,3 +33,7 @@
 - **[agentic-investment-harness](https://github.com/bor799/agentic-investment-harness)** — 同套方法在投资研究上的延伸：人类权威优先的投资 Agent 框架
 
 *其余实验（耐力运动分析、徒步推荐等）见仓库列表。*
+
+## 网球训练复盘
+
+[网球训练复盘 Skill](https://github.com/bor799/tennis-practice-skill) · 用原片分析正手和双反，交付离线 HTML 与原声高光。
