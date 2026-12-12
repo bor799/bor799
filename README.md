@@ -8,7 +8,7 @@
 
 **延伸工具**
 
-• [tennis-practice-skill](https://github.com/bor799/tennis-practice-skill) - 网球原片复盘 Skill 与离线报告<br>• [endurance-health-analyst](https://github.com/bor799/endurance-health-analyst) - 本地优先的耐力运动解释引擎<br>• [dawn-watch](https://github.com/bor799/dawn-watch) - Apple Watch 睡眠与晨间激活工具
+• [tennis-practice-skill](https://github.com/bor799/tennis-practice-skill) - 网球原片复盘 Skill 与离线报告<br>• [endurance-health-analyst](https://github.com/bor799/endurance-health-analyst) - 本地耐力运动解释引擎<br>• [dawn-watch](https://github.com/bor799/dawn-watch) - Apple Watch 睡眠与晨间激活工具
 </td>
 <td width="600px" valign="top">
 
